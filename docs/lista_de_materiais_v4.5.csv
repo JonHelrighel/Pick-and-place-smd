@@ -1,0 +1,33 @@
+﻿Item;Quantidade;Uso
+Perfil de alumínio 20 x 40, 500 mm;3;Eixos Y (2) e X (1)
+Perfil de alumínio 20 x 40, 420 mm;2;Vigas
+Perfil de alumínio 20 x 40, 150 mm;4;Pernas
+Perfil de alumínio 20 x 20, 380 mm;2;Travessas
+Cantoneira de 90 graus para canal de 20;20;Estrutura
+Trilho MGN12 de 500 mm com patim MGN12H;3;Eixos Y (2) e X (1)
+Trilho MGW7 de 100 mm com patim MGW7C;2;Cabeçote
+Motor NEMA 17, corpo de 40 mm;4;Y (2), X (1), Z (1)
+Polia GT2 de 20 dentes, furo de 5 mm;4;Motores
+Polia lisa para correia de 6 mm, furo de 5 mm;10;Y (6), X (3), Z (1)
+Correia GT2 aberta de 6 mm, 1,25 m;3;Y (2), X (1)
+Correia GT2 de 6 mm, percurso de cerca de 272 mm;1;Z
+Sensor óptico de fim de curso;3;Um por eixo
+Arduino Mega 2560;1;GRBL
+RAMPS 1.4 com 3 drivers;1;Motores e sensores
+Fonte 12 V 5 A;1;Motores
+Câmera USB, furação de 32 x 32 mm;1;Cabeçote
+Parafuso M5 x 8;40;Cantoneiras
+Porca T M5;45;Cantoneiras (40) e caixa (5)
+Parafuso M5 x 10;5;Caixa da eletrônica
+Parafuso M5 x 25;6;Suportes nas pontas dos perfis
+Parafuso M5 x 30;9;Polias X e Y
+Parafuso M5 x 40;1;Polia Z
+Porca M5;10;Polias
+Parafuso M3 x 6;28;Motor Z (4), cabeçote (4), trilhos Z (8), carros Z (8), EscondeCabosMotor (4)
+Parafuso M3 x 8;49;Trilhos MGN12 (33), motor X (4), patins Y (8), prensas da correia X (4)
+Parafuso M3 x 10;32;Motores Y (8), caixa da câmera (6), garras da correia Y (8), sensores (6), PassaCabosTeste (4)
+Porca T M3;33;Trilhos MGN12
+Porca M3;10;Sensores (6) e PassaCabosTeste (4)
+Arruela M3;4;Motor Z
+Inserto M3 para furo de 4 mm;16;head-base (8) e garras da correia Y (8)
+Filamento PETG;até 2,1 kg;Peças impressas, valor para peças maciças

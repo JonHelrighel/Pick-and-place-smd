@@ -1,0 +1,8 @@
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+venv/
+__pycache__/
+*.pt
+build/
