@@ -24,10 +24,11 @@ Parafuso M5 x 30;9;Polias X e Y
 Parafuso M5 x 40;1;Polia Z
 Porca M5;10;Polias
 Parafuso M3 x 6;28;Motor Z (4), cabeçote (4), trilhos Z (8), carros Z (8), EscondeCabosMotor (4)
-Parafuso M3 x 8;49;Trilhos MGN12 (33), motor X (4), patins Y (8), prensas da correia X (4)
-Parafuso M3 x 10;32;Motores Y (8), caixa da câmera (6), garras da correia Y (8), sensores (6), PassaCabosTeste (4)
+Parafuso M3 x 8;52;Trilhos MGN12 (33), motor X (4), patins Y (8), prensas da correia X (4), Arduino (3)
+Parafuso M3 x 10;24;Motores Y (8), caixa da câmera (6), sensores (6), PassaCabosTeste (4)
+Parafuso M3 x 12;8;Garras da correia Y
 Porca T M3;33;Trilhos MGN12
 Porca M3;10;Sensores (6) e PassaCabosTeste (4)
 Arruela M3;4;Motor Z
-Inserto M3 para furo de 4 mm;16;head-base (8) e garras da correia Y (8)
+Inserto M3 para furo de 4 mm;19;head-base (8), MontSupMotorX (4), MontSupPoliaX (4) e RaspBox (3)
 Filamento PETG;até 2,1 kg;Peças impressas, valor para peças maciças

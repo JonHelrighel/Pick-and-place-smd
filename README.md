@@ -9,7 +9,7 @@ O repositório tem duas versões. A 4.5 é a máquina que construí. A 5.0 é o 
   <img src="midia/demo.gif" height="300" alt="Máquina em movimento com a tela do OpenPnP">
 </p>
 
-[Guia de montagem da 4.5](docs/Guia_de_Montagem_v4.5.pdf) | [Guia da 5.0](docs/Guia_de_Montagem_v5.0.pdf) | [Vídeo com narração, 5 min](midia/pick_and_place_funcionando.mp4) | Materiais: [4.5](docs/lista_de_materiais_v4.5.csv), [5.0](docs/lista_de_materiais_v5.0.csv)
+[Montagem da 4.5, passo a passo](docs/montagem_v4.5/README.md) | Guias em PDF: [4.5](docs/Guia_de_Montagem_v4.5.pdf), [5.0](docs/Guia_de_Montagem_v5.0.pdf) | [Vídeo com narração, 5 min](midia/pick_and_place_funcionando.mp4) | Materiais: [4.5](docs/lista_de_materiais_v4.5.csv), [5.0](docs/lista_de_materiais_v5.0.csv)
 
 ## Pesquisa
 
@@ -45,7 +45,7 @@ Também mudam:
 - a caixa da eletrônica, que vai para o lado de fora, com tampa lateral;
 - os cabos, que correm em esteiras e calhas.
 
-Perfis, trilhos, motores, eletrônica e programas são os mesmos.
+Perfis, trilhos, motores, eletrônica e programas são os mesmos. O [documento do projeto](docs/Projeto_v5.0.pdf) compara as duas versões.
 
 <p align="center"><img src="docs/conjunto_v5.0.png" width="560" alt="Versão 5.0 montada no SolidWorks"></p>
 
@@ -71,7 +71,11 @@ Os parafusos, as porcas e os insertos estão nas listas completas.
 
 ## Montagem
 
-Siga o [guia da 4.5](docs/Guia_de_Montagem_v4.5.pdf). Ele traz a ordem de montagem, o parafuso de cada ponto, as ligações, a configuração e os testes.
+A 4.5 tem 33 passos, cada um com figuras do encaixe e dos parafusos e com a lista do que separar. Eles podem ser seguidos [aqui no GitHub](docs/montagem_v4.5/README.md), onde o nome de cada peça abre o modelo 3D.
+
+<p align="center"><img src="docs/montagem_v4.5/img/p7a.png" width="330" alt="Encaixe do motor Y"> <img src="docs/montagem_v4.5/img/p22a.png" width="260" alt="Encaixe dos carros Z"></p>
+
+O [guia da 4.5 em PDF](docs/Guia_de_Montagem_v4.5.pdf) tem os mesmos passos e também o que comprar, as ligações, a configuração e os testes. A 5.0 tem 34 passos, no [guia dela](docs/Guia_de_Montagem_v5.0.pdf).
 
 ## Programas
 
@@ -82,7 +86,7 @@ Siga o [guia da 4.5](docs/Guia_de_Montagem_v4.5.pdf). Ele traz a ordem de montag
 ## Arquivos
 
 ```
-docs/       guias em PDF, vistas e listas de materiais
+docs/       guias em PDF, montagem passo a passo, vistas e listas de materiais
 hardware/   v4.5 e v5.0: STL, STEP e SolidWorks
 firmware/   GRBL para Arduino Mega e RAMPS 1.4
 openpnp/    configuração da máquina e scripts
