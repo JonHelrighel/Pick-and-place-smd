@@ -9,7 +9,7 @@ O repositório tem duas versões. A 4.5 é a máquina que construí. A 5.0 é o 
   <img src="midia/demo.gif" height="300" alt="Máquina em movimento com a tela do OpenPnP">
 </p>
 
-[Montagem da 4.5, passo a passo](docs/montagem_v4.5/README.md) | Guias em PDF: [4.5](docs/Guia_de_Montagem_v4.5.pdf), [5.0](docs/Guia_de_Montagem_v5.0.pdf) | [Vídeo com narração, 5 min](midia/pick_and_place_funcionando.mp4) | Materiais: [4.5](docs/lista_de_materiais_v4.5.csv), [5.0](docs/lista_de_materiais_v5.0.csv)
+[Montagem da 4.5, passo a passo](docs/montagem_v4.5/README.md) | Guias em PDF: [4.5](docs/Guia_de_Montagem_v4.5.pdf), [5.0](docs/Guia_de_Montagem_v5.0.pdf) | [Vídeo com narração, 5 min](midia/pick_and_place_funcionando.mp4) | Materiais: [4.5](docs/lista_de_materiais_v4.5.csv), [5.0](docs/lista_de_materiais_v5.0.csv) | [Ensaios](docs/ensaios/README.md)
 
 ## Pesquisa
 
@@ -28,6 +28,19 @@ Um Arduino Mega com RAMPS 1.4 roda o GRBL e recebe os comandos do OpenPnP pela U
 | ![Detecção do componente](midia/deteccao_componente.jpg) | ![Detecção da placa](midia/deteccao_placa.jpg) |
 
 Os três eixos, os sensores, a câmera e a detecção funcionam. O ciclo completo roda sem descer o bico. Faltam a bomba de vácuo, os motores que giram os bicos e o teste com peças.
+
+## Ensaios
+
+Medi a repetibilidade da 4.5 com a câmera do cabeçote e uma folha com 20 marcas, em duas séries de 12 e 18 ciclos.
+
+| | X | Y |
+|---|---|---|
+| Repetibilidade (±3 desvios padrão) | ±43 µm | ±99 µm |
+| Folga entre os sentidos de aproximação | 139 µm | 214 µm |
+
+<p align="center"><img src="docs/ensaios/img/dispersao.jpg" width="400" alt="Dispersão das visitas em torno da média de cada ponto"></p>
+
+O método, os outros gráficos e as limitações estão em [Ensaios de repetibilidade](docs/ensaios/README.md).
 
 ## Versão 5.0
 
@@ -86,7 +99,7 @@ O [guia da 4.5 em PDF](docs/Guia_de_Montagem_v4.5.pdf) tem os mesmos passos e ta
 ## Arquivos
 
 ```
-docs/       guias em PDF, montagem passo a passo, vistas e listas de materiais
+docs/       guias em PDF, montagem passo a passo, ensaios, vistas e listas de materiais
 hardware/   v4.5 e v5.0: STL, STEP e SolidWorks
 firmware/   GRBL para Arduino Mega e RAMPS 1.4
 openpnp/    configuração da máquina e scripts
